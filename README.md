@@ -17,9 +17,7 @@ I also contribute to [SSW Rules](https://github.com/SSWConsulting/SSW.Rules) and
 
 ### Tech stack
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,nextjs,react,angular,electron,nodejs,py,azure,githubactions&perline=11" alt="C#, .NET, TypeScript, Next.js, React, Angular, Electron, Node.js, Python, Azure, GitHub Actions" />
-
-Also: AI agents and MCP · Claude Code · React Native · Microsoft Fabric (PySpark, Spark SQL) · Power BI and DAX · SQL Server
+<img src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,ts,nextjs,react,reactnative,angular,electron,nodejs,py,mcp,claude,fabric,pyspark,pbi,sqlserver,azure,githubactions&perline=9&theme=dark" alt="C#, .NET, TypeScript, Next.js, React, React Native, Angular, Electron, Node.js, Python, MCP, Claude, Microsoft Fabric, PySpark, Power BI, SQL Server, Azure, GitHub Actions" />
 
 ### GitHub activity
 
