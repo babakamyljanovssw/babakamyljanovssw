@@ -1,33 +1,40 @@
-### Hi there 👋 I'm Babanazar
+## Hi, I'm Babanazar (Baba)
 
-- 🤖 Software engineer. I use Claude every day at work, and I share the AI setups, skills, how to create and edit videos using AI.
-- 💬 Ask me about C# & .NET (ASP.NET Core, Blazor), TypeScript, Next.js, Astro & TinaCMS, Angular, SQL Server, and AI-assisted development with Claude Code
-- 📱 AI workflows I post: [Instagram @babanazar.ai](https://www.instagram.com/babanazar.ai/) · [X @babanazar_ai](https://x.com/babanazar_ai)
-- 📫 How to reach me: babanazar.work@gmail.com
-- 😄 Pronouns: He/him
+Software engineer. I build AI-powered products, full-stack web and mobile apps, and data platforms.
 
-<!--
-[![Babanazar's github stats](https://github-readme-stats.vercel.app/api?username=babakamyljanovssw&theme=dark)](https://github.com/babakamyljanovssw/github-readme-stats)
--->
+At [SSW](https://www.ssw.com.au) I work on [YakShaver](https://yakshaver.ai/), an AI product that turns meetings and screen recordings into backlog items. I build its MCP and OAuth integrations, desktop app and .NET backend. I also build Microsoft Fabric pipelines and Power BI reports.
 
-## 📊 GitHub at a Glance
+### Projects
 
-<!-- Profile Summary Card -->
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=babakamyljanovssw&theme=github_dark)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[YakShaver](https://yakshaver.ai/)**<br>[Desktop repo](https://github.com/SSWConsulting/SSW.YakShaver.Desktop) | AI tool that turns meetings and screen recordings into ready-to-work backlog items. I build its MCP and OAuth integrations, desktop app and backend. | Electron, TypeScript, .NET, Azure, MCP |
+| **Data platform & BI**<br>Microsoft Certified: Power BI Data Analyst (PL-300) | Microsoft Fabric lakehouse pipelines from Bronze to Gold, fact tables and semantic models built from Dynamics 365 CRM data, and Power BI reports for the business. | Microsoft Fabric, PySpark, Spark SQL, T-SQL, Power BI, DAX |
+| **[Zaman Logistics](https://zamanlogistic.com/)**<br>[App Store](https://apps.apple.com/app/id6760119040) · [Google Play](https://play.google.com/store/apps/details?id=com.babanazarkamyljanov.zamanlogistics) | Freight management platform with a web portal, iOS and Android apps, and an API. I architected and built it. | Next.js, React Native (Expo), .NET, TypeScript |
+| **[Reel Engine](https://babakamyljanovssw.github.io/babanazar-digital/)** | Turns one idea into a finished vertical video reel inside Claude Code: script, voice, captions, animated scenes and the final MP4. | Claude Code, Node.js, Python, FFmpeg |
 
----
+I also contribute to [SSW Rules](https://github.com/SSWConsulting/SSW.Rules) and the [SSW website](https://github.com/SSWConsulting/SSW.Website) (Next.js, TinaCMS).
 
-## 🧮 Stats & Languages
+### Tech stack
 
-<p float="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=babakamyljanovssw&theme=github_dark" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=babakamyljanovssw&theme=github_dark" width="49%" />
-</p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,nextjs,react,angular,electron,nodejs,py,azure,githubactions&perline=11" alt="C#, .NET, TypeScript, Next.js, React, Angular, Electron, Node.js, Python, Azure, GitHub Actions" />
 
----
+Also: AI agents and MCP · Claude Code · React Native · Microsoft Fabric (PySpark, Spark SQL) · Power BI and DAX · SQL Server
 
-## ⏱️ Productivity Patterns
+### GitHub activity
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=babakamyljanovssw&theme=github_dark&utcOffset=8)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=babakamyljanovssw&theme=github_dark">
+  <img alt="GitHub contributions, including private work" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=babakamyljanovssw&theme=github" width="100%">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=babakamyljanovssw&hide=stars,commits,contribs&show=prs_merged,reviews&hide_rank=true&show_icons=true&hide_border=true&custom_title=Pull%20requests%20%26%20reviews&theme=github_dark">
+  <img alt="Pull requests opened, merged and reviewed, and issues" src="https://github-stats-extended.vercel.app/api?username=babakamyljanovssw&hide=stars,commits,contribs&show=prs_merged,reviews&hide_rank=true&show_icons=true&hide_border=true&custom_title=Pull%20requests%20%26%20reviews&theme=light_github">
+</picture>
+
+### Contact
+
+[![Email](https://img.shields.io/badge/Email-babanazar.work%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:babanazar.work@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-babanazarkamyljanov-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHJlY3QgeD0nMicgeT0nOScgd2lkdGg9JzQnIGhlaWdodD0nMTMnIGZpbGw9J3doaXRlJy8%2BPGNpcmNsZSBjeD0nNCcgY3k9JzQuNScgcj0nMi4zJyBmaWxsPSd3aGl0ZScvPjxwYXRoIGQ9J005IDloMy44djEuOGMuNi0xLjEgMi0yLjEgNC0yLjEgNCAwIDQuNyAyLjYgNC43IDZWMjJoLTR2LTYuNGMwLTEuNSAwLTMuNS0yLjItMy41cy0yLjUgMS43LTIuNSAzLjRWMjJIOXonIGZpbGw9J3doaXRlJy8%2BPC9zdmc%2B)](https://www.linkedin.com/in/babanazarkamyljanov/) [![X](https://img.shields.io/badge/X-%40babanazar__ai-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/babanazar_ai) [![Instagram](https://img.shields.io/badge/Instagram-%40babanazar.ai-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/babanazar.ai/)
+
+On X and Instagram I share the AI workflows and Claude Code setups I use.
