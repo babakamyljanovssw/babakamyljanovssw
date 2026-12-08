@@ -29,8 +29,8 @@ Also: AI agents and MCP · Claude Code · React Native · Microsoft Fabric (PySp
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=babakamyljanovssw&hide=stars,commits,contribs&show=prs_merged,reviews&hide_rank=true&show_icons=true&hide_border=true&custom_title=Pull%20requests%20%26%20reviews&theme=github_dark">
-  <img alt="Pull requests opened, merged and reviewed, and issues" src="https://github-stats-extended.vercel.app/api?username=babakamyljanovssw&hide=stars,commits,contribs&show=prs_merged,reviews&hide_rank=true&show_icons=true&hide_border=true&custom_title=Pull%20requests%20%26%20reviews&theme=light_github">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=babakamyljanovssw&hide=stars%2Ccommits%2Ccontribs&show=prs_merged%2Creviews&hide_rank=true&show_icons=true&hide_border=true&custom_title=Pull%20requests%20%26%20reviews&theme=github_dark">
+  <img alt="Pull requests opened, merged and reviewed, and issues" src="https://github-stats-extended.vercel.app/api?username=babakamyljanovssw&hide=stars%2Ccommits%2Ccontribs&show=prs_merged%2Creviews&hide_rank=true&show_icons=true&hide_border=true&custom_title=Pull%20requests%20%26%20reviews&theme=light_github">
 </picture>
 
 ### Contact
