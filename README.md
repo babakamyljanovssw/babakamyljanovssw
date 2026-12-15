@@ -1,4 +1,4 @@
-## Hi, I'm Babanazar (Baba)
+## Hi, I'm Babanazar
 
 Software engineer. I build AI-powered products, full-stack web and mobile apps, and data platforms.
 
