@@ -23,7 +23,7 @@ I also contribute to [SSW Rules](https://github.com/SSWConsulting/SSW.Rules) and
 
 ### Tech stack
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,ts,nextjs,react,reactnative,angular,electron,nodejs,py,mcp,claude,fabric,pyspark,pbi,sqlserver,postgres,supabase,azure,docker,n8n,githubactions&perline=10&theme=dark" alt="C#, .NET, TypeScript, Next.js, React, React Native, Angular, Electron, Node.js, Python, MCP, Claude, Microsoft Fabric, PySpark, Power BI, SQL Server, PostgreSQL, Supabase, Azure, Docker, n8n, GitHub Actions" />
+<img src="assets/tech-stack.svg" alt="C#, .NET, TypeScript, Next.js, React, React Native, Angular, Electron, Node.js, Python, MCP, Claude, Microsoft Fabric, PySpark, Power BI, SQL Server, PostgreSQL, Supabase, Azure, Docker, n8n, GitHub Actions" />
 
 ### GitHub activity
 
